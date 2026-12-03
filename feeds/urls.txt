@@ -34,10 +34,10 @@ http://45.88.91.135:35146/b/linux
 http://31.56.209.73:65161/s/amd64
 http://31.56.209.73:65161/s/kal64
 http://31.56.209.73:65161/s/kswpad
+http://upx.sf.net
 http://194.59.30.147:15653/s/amd64
 http://194.59.30.147:15653/s/kal64
 http://194.59.30.147:15653/s/kswpad
-http://upx.sf.net
 http://www.google.com/setup.sh
 http://147.79.62.90/
 http://31.56.209.73:32461/s/linux
