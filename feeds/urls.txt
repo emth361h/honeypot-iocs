@@ -1,12 +1,12 @@
 http://5.189.149.171/f/brute/m/.16_
 http://5.189.149.171/f/b/m/.16_
 http://83.168.69.95/
-http://192.227.210.190/dred
-http://213.232.114.14/handshakebins.sh
 http://151.244.234.24:65133/s/amd64
 http://151.244.234.24:65133/s/kal64
-http://130.12.182.19/f/m/.b0s_x86_64
+http://192.227.210.190/dred
+http://213.232.114.14/handshakebins.sh
 http://151.244.234.24:65133/s/kswpad
+http://130.12.182.19/f/m/.b0s_x86_64
 http://151.244.234.24:65133/s/linux
 http://83.168.69.95/hggseiqwekf.sh
 http://45.88.91.135:35146/b/kal64
@@ -35,11 +35,11 @@ http://45.88.91.135:35146/b/linux
 http://31.56.209.73:65161/s/amd64
 http://31.56.209.73:65161/s/kal64
 http://31.56.209.73:65161/s/kswpad
-http://upx.sf.net
 http://89.125.126.110/p2s_bin/p2s_deface.linux.aarch64
 http://89.125.126.110/p2s_bin/p2s_deface.linux.amd64
 http://89.125.126.110/p2s_bin/p2s_deface.linux.arm64
 http://89.125.126.110/p2s_bin/p2s_deface.linux.x86_64
+http://upx.sf.net
 http://194.59.30.147:15653/s/amd64
 http://194.59.30.147:15653/s/kal64
 http://194.59.30.147:15653/s/kswpad
@@ -62,6 +62,7 @@ http://31.56.209.73:65161/b/kswpad
 http://45.88.91.135:35146/s/linux
 http://metadata.google.internal/computeMetadata/v1/instance/id
 http://193.161.193.99:53112/w.sh
+http://193.25.217.89/bin/wi.sh
 http://83.168.69.95/aarch64
 http://83.168.69.95/armv4l
 http://83.168.69.95/armv5l
