@@ -70,5 +70,14 @@ jobs:
             echo "No feed changes - skip commit"
           else
             git commit -m "automation: rebuild IOC feeds [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git rebase --abort >/dev/null 2>&1 || true
+              if git pull --rebase origin master && git push origin master; then
+                exit 0
+              fi
+              echo "push raced with a concurrent update - retry $i/3"
+              sleep 10
+            done
+            echo "::error::automation push failed after 3 retries"
+            exit 1
           fi
