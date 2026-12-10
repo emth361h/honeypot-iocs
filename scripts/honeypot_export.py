@@ -12,7 +12,7 @@ timestamp / コマンド本文 / login成否のイベント列) は一切出力�
 
 環境依存の値は環境変数 / 外部configからのみ読む (公開コードに実値を埋めない):
   HONEYPOT_SELF_IPS      カンマ区切り。自ホストIP (出力から完全除外+テキスト内マスク)
-  HONEYPOT_EXCLUDE_NETS  カンマ区切り。除外network (未設定ならloopback/RFC1918のみ)
+  HONEYPOT_EXCLUDE_NETS  カンマ区切り。追加除外network (非global IPは常に除外)
   HONEYPOT_DECOY_CONFIG  decoy判定keywordのjson (未設定ならdecoy判定なし=全てrequest)
     例: /etc/honeypot-iocs/decoy-patterns.json  {"keywords": [".env", ...]}
   HONEYPOT_EVIDENCE_DIR  証拠ディレクトリ (ファイル名 YYMMDD-HHMMSS-hash16-… の
@@ -40,9 +40,13 @@ URL_RE = __import__("re").compile(r"https?://[A-Za-z0-9._\-/:?=&%#~]+")
 
 # --- 設定 (危険なデフォルト値は持たない) --------------------------------------
 SELF_IPS = [x.strip() for x in os.environ.get("HONEYPOT_SELF_IPS", "").split(",") if x.strip()]
+# HONEYPOT_EXCLUDE_NETS は追加の除外network (自管理network等のglobal IP帯用)。
+# loopback/RFC1918/link-local等の非global IPは、env設定の有無にかかわらず常に除外する。
+# (2026-12-09の教訓: env設定が組み込み除外listを「置換」していたため、運用envでは
+#  127.0.0.1がobservationsに混入し、validate_rawのgateが全体exportを落として2日間凍結。
+#  ここをvalidate_rawと同じis_global基準に揃え、gateに届く前に落とす)
 EXCLUDE_NETS = [ipaddress.ip_network(n) for n in os.environ.get(
-    "HONEYPOT_EXCLUDE_NETS",
-    "127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::1/128,fe80::/10").split(",") if n]
+    "HONEYPOT_EXCLUDE_NETS", "").split(",") if n]
 
 DECOY_KEYWORDS = []
 _cfg = os.environ.get("HONEYPOT_DECOY_CONFIG", "")
@@ -67,6 +71,8 @@ def ip_excluded(ip: str) -> bool:
     except ValueError:
         return True
     if ip in SELF_IPS:
+        return True
+    if not a.is_global:  # loopback/RFC1918/link-local等。validate_rawと同一基準
         return True
     return any(a in n for n in EXCLUDE_NETS)
 
