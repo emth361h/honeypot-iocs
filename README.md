@@ -10,22 +10,22 @@ Indicators of compromise observed on a self-hosted, internet-facing honeypot
 ## Current stats
 
 <!-- AUTO-STATS:START -->
-Updated: 2026-12-10T23:59:59Z
+Updated: 2026-12-11T00:00:00Z
 
-- Indicators: **40576** (IPv4 14698, IPv6 0, URL 78, SHA256 25800)
-- Status: 31283 active / 2182 stale / 7111 expired
-- High-confidence blocklist (`feeds/blocklist-high.txt`): 6048 entries
+- Indicators: **41185** (IPv4 14803, IPv6 0, URL 81, SHA256 26301)
+- Status: 31942 active / 2163 stale / 7080 expired
+- High-confidence blocklist (`feeds/blocklist-high.txt`): 6077 entries
 - Research scanners (separate list, do **not** block): 48
 
 <details><summary>By event type</summary>
 
 | event_type | count | severity | confidence | TTL(days) |
 |---|---|---|---|---|
-| unknown-artifact | 25800 | medium | 30 | 365 |
-| ssh-post-auth | 6141 | high | 90 | 90 |
-| http-scan | 4381 | low | 30 | 14 |
-| ssh-probe | 4082 | low | 20 | 7 |
-| payload-url | 78 | high | 80 | 90 |
+| unknown-artifact | 26301 | medium | 30 | 365 |
+| ssh-post-auth | 6167 | high | 90 | 90 |
+| http-scan | 4435 | low | 30 | 14 |
+| ssh-probe | 4107 | low | 20 | 7 |
+| payload-url | 81 | high | 80 | 90 |
 | research-scanner | 48 | info | 90 | 90 |
 | ssh-bruteforce | 41 | medium | 60 | 30 |
 | ssh-malware-drop | 5 | critical | 100 | 180 |
