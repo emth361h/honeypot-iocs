@@ -2,6 +2,10 @@
 
 Generated automatically from feed rebuilds. Newest first.
 
+## 2026-12-21
+
++143 IPv4/v6, +444 SHA256, +36 reactivated
+
 ## 2026-12-20
 
 -134 expired
