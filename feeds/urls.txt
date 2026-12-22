@@ -60,6 +60,7 @@ http://10.0.0.4/actuator/env
 http://10.0.0.4/robots.txt
 http://127.0.0.1/
 http://127.0.0.1/robots.txt
+http://149.245.192.148/f/brute/m/.16_
 http://168.63.129.16/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https://management.azure.com/&msi_res_id=/subscriptions/2951ac70-27d6-40cc-a52e-ac3556c691cc/resourcegroups/liberal-online/providers/Microsoft.ManagedIdentity/userAssignedIdentities/default
 http://168.63.129.16/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https://management.azure.com/&object_id=00000000-0000-0000-0000-000000000000&msi_res_id=/subscriptions/2951ac70-27d6-40cc-a52e-ac3556c691cc/resourcegroups/liberal-online/providers/Microsoft.ManagedIdentity/userAssignedIdentities/x
 http://168.63.129.16/metadata/identity/oauth2/token?api-version=2020-06-01&resource=https://management.azure.com/&client_id=00000000-0000-0000-0000-000000000000
