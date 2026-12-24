@@ -1,22 +1,22 @@
 {
-  "active": 37242,
+  "active": 37968,
   "by_event_type": {
-    "http-scan": 4985,
+    "http-scan": 5032,
     "payload-url": 115,
     "research-scanner": 57,
     "ssh-bruteforce": 46,
     "ssh-malware-drop": 5,
-    "ssh-post-auth": 6560,
-    "ssh-probe": 4485,
-    "unknown-artifact": 32041
+    "ssh-post-auth": 6579,
+    "ssh-probe": 4527,
+    "unknown-artifact": 32600
   },
-  "expired": 8342,
-  "indicators": 48294,
-  "ipv4": 16138,
+  "expired": 8295,
+  "indicators": 48961,
+  "ipv4": 16246,
   "ipv6": 0,
   "schema": "v2",
-  "sha256": 32041,
-  "stale": 2710,
-  "updated": "2026-12-23T23:59:59Z",
+  "sha256": 32600,
+  "stale": 2698,
+  "updated": "2026-12-24T00:00:00Z",
   "url": 115
 }
