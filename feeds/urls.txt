@@ -14,6 +14,9 @@ http://213.232.114.14/handshakebins.sh
 http://130.12.182.19/f/m/.b0s_x86_64
 http://83.168.69.95/hggseiqwekf.sh
 http://196.251.102.210/8844
+http://196.251.69.43:54322/b/amd64
+http://196.251.69.43:54322/b/kal64
+http://196.251.69.43:54322/b/kswpad
 http://45.88.91.135:35146/b/kal64
 http://45.88.91.135:35146/b/amd64
 http://45.88.91.135:35146/b/kswpad
@@ -21,9 +24,6 @@ http://213.232.114.14/nokillbins/handshakebins.sh
 http://31.56.209.73:32461/b/kal64
 http://45.88.91.135:35146/s/amd64
 http://45.88.91.135:35146/s/kal64
-http://196.251.69.43:54322/b/amd64
-http://196.251.69.43:54322/b/kal64
-http://196.251.69.43:54322/b/kswpad
 http://31.56.209.73:32461/b/amd64
 http://31.56.209.73:32461/b/kswpad
 http://45.88.91.135:35146/s/kswpad
@@ -99,6 +99,7 @@ https://10.0.0.4/actuator/heapdump
 https://10.0.0.4/healthz/e8f3-env
 https://172.30.0.1/
 https://172.30.0.1/actuator/env
+https://ifconfig.me
 http://193.161.193.99:53112/w.sh
 http://193.25.217.89/bin/wi.sh
 http://83.168.69.95/aarch64
