@@ -1,5 +1,5 @@
 {
-  "active": 39400,
+  "active": 39261,
   "by_event_type": {
     "http-scan": 5281,
     "payload-url": 123,
@@ -10,13 +10,13 @@
     "ssh-probe": 4716,
     "unknown-artifact": 34540
   },
-  "expired": 9092,
+  "expired": 9209,
   "indicators": 51401,
   "ipv4": 16738,
   "ipv6": 0,
   "schema": "v2",
   "sha256": 34540,
-  "stale": 2909,
-  "updated": "2026-12-31T00:00:00Z",
+  "stale": 2931,
+  "updated": "2026-12-31T23:59:59Z",
   "url": 123
 }
