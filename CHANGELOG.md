@@ -4,7 +4,7 @@ Generated automatically from feed rebuilds. Newest first.
 
 ## 2027-01-02
 
-+97 IPv4/v6, +142 SHA256, +35 reactivated
+-107 expired
 
 ## 2027-01-01
 

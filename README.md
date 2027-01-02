@@ -10,10 +10,10 @@ Indicators of compromise observed on a self-hosted, internet-facing honeypot
 ## Current stats
 
 <!-- AUTO-STATS:START -->
-Updated: 2027-01-02T00:00:00Z
+Updated: 2027-01-02T23:59:59Z
 
 - Indicators: **51837** (IPv4 16920, IPv6 0, URL 125, SHA256 34792)
-- Status: 39531 active / 3010 stale / 9296 expired
+- Status: 39394 active / 3040 stale / 9403 expired
 - High-confidence blocklist (`feeds/blocklist-high.txt`): 6609 entries
 - Research scanners (separate list, do **not** block): 58
 
